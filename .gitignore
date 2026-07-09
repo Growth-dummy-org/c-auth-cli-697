@@ -1,0 +1,3 @@
+*.o
+auth
+.DS_Store
